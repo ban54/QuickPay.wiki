@@ -1,10 +1,10 @@
 1. 在项目根目录的build.gradle中添加
-`allprojects {
-		repositories {
-			...
-			maven { url 'https://jitpack.io' }
-		}
-	}`
+> allprojects {
+>     repositories {
+> 	   ...
+> 	    maven { url 'https://jitpack.io' }
+>      }
+> }
 2. 在project的build.gralde中增加依赖
 `dependencies {
 	        implementation 'com.github.ban54:QuickPay:v0.0.4'
